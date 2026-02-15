@@ -1,0 +1,84 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-base: #060816;
+  --bg-soft: #0f152e;
+  --accent: #76e4d1;
+  --accent-soft: #95eedf;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at 20% 10%, rgb(118 228 209 / 12%), transparent 35%),
+    radial-gradient(circle at 80% 15%, rgb(120 137 255 / 15%), transparent 35%),
+    linear-gradient(160deg, #050711 0%, #0a0f24 45%, #050711 100%);
+  color: #f8fafc;
+  font-family: "Manrope", sans-serif;
+}
+
+.theme-light {
+  background: linear-gradient(155deg, #f8fafc 0%, #e2e8f0 100%);
+}
+
+.theme-light .glass {
+  border-color: rgb(15 23 42 / 18%);
+  background: rgb(255 255 255 / 72%);
+  box-shadow: 0 12px 28px rgb(15 23 42 / 10%);
+}
+
+.theme-light .text-white,
+.theme-light .text-slate-100,
+.theme-light .text-slate-200,
+.theme-light .text-slate-300,
+.theme-light .text-slate-400 {
+  color: #0f172a !important;
+}
+
+.theme-light .border-white\/10,
+.theme-light .border-white\/15,
+.theme-light .border-white\/20 {
+  border-color: rgb(15 23 42 / 20%) !important;
+}
+
+.theme-light .bg-black\/20,
+.theme-light .bg-black\/30,
+.theme-light .bg-white\/10,
+.theme-light .bg-white\/6 {
+  background-color: rgb(255 255 255 / 70%) !important;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.glass {
+  border: 1px solid rgb(255 255 255 / 14%);
+  background: rgb(255 255 255 / 6%);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 10px 30px rgb(2 6 23 / 35%);
+}
+
+@media (max-width: 640px) {
+  body {
+    background:
+      radial-gradient(circle at 15% 8%, rgb(118 228 209 / 15%), transparent 30%),
+      linear-gradient(160deg, #050711 0%, #0b1129 45%, #050711 100%);
+  }
+}
